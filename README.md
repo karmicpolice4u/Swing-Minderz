@@ -1,0 +1,1 @@
+Host this folder on Netlify, Vercel, or GitHub Pages. Then open the hosted link on iPhone and use Share > Add to Home Screen.

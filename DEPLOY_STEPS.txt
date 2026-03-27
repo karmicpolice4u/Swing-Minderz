@@ -1,0 +1,5 @@
+1. Download the zip and unzip it.
+2. Fastest: drag the unzipped folder contents into Netlify Drop.
+3. Or upload to Vercel / GitHub Pages.
+4. Open the hosted URL on your phone.
+5. In Safari: Share > Add to Home Screen.
